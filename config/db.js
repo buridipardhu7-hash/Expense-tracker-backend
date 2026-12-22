@@ -17,4 +17,5 @@ module.exports = connectDB;
 
 if (process.env.DNS_SERVERS) {
   require('dns').setServers(process.env.DNS_SERVERS.split(','));
+  
 }

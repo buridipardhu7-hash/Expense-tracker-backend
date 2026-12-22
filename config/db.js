@@ -1,3 +1,6 @@
+const dns = require('dns');
+dns.setServers(['8.8.8.8', '1.1.1.1']);
+
 const mongoose = require('mongoose');
 
 const connectDB = async () => {
@@ -11,3 +14,7 @@ const connectDB = async () => {
 };
 
 module.exports = connectDB;
+
+if (process.env.DNS_SERVERS) {
+  require('dns').setServers(process.env.DNS_SERVERS.split(','));
+}

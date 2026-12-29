@@ -31,13 +31,13 @@ Node.js, Express.js, MongoDB Atlas, Mongoose, bcryptjs, jsonwebtoken, dotenv, co
 
 ## Folder Structure
 ```
-config/       -> database connection (Member 1)
-models/       -> User and Expense schemas (Member 1)
-controllers/  -> authController (Member 2), expenseController (Member 4)
-routes/       -> authRoutes (Member 2), expenseRoutes (Member 4)
-middleware/   -> authMiddleware, errorMiddleware (Member 3)
-postman/      -> Postman collection (Member 5)
-server.js     -> app entry point (Member 1)
+config/       -> database connection ( B Pardhu 252U1R8012 )
+models/       -> User and Expense schemas ( B Pardhu 252U1R8012 )
+controllers/  -> authController (B Yashwanth 252U1R8011), expenseController (D Gowtham Yadav 252U1R8017)
+routes/       -> authRoutes (B Yashwanth 252U1R8011), expenseRoutes (D Gowtham Yadav 252U1R8017)
+middleware/   -> authMiddleware, errorMiddleware (C Radhika 252U1R8013)
+postman/      -> Postman collection (Amitha Gajjela 252U1R8022)
+server.js     -> app entry point ( B Pardhu 252U1R8012 )
 ```
 
 ## API Endpoints
@@ -122,8 +122,8 @@ npx newman run postman/Expense_Tracker.postman_collection.json
 ## Team
 | Member | Responsibility |
 |---|---|
-| Member 1 | Setup, DB config, schemas, server.js |
-| Member 2 | Authentication controller and routes |
-| Member 3 | JWT middleware and error middleware |
-| Member 4 | Expense CRUD, query engine, ownership |
-| Member 5 | Postman collection and documentation |
+|  B Pardhu 252U1R8012  | Setup, DB config, schemas, server.js |
+| B Yashwanth 252U1R8011 | Authentication controller and routes |
+| C Radhika 252U1R8013 | JWT middleware and error middleware |
+| D Gowtham Yadav 252U1R8017 | Expense CRUD, query engine, ownership |
+| Amitha Gajjela 252U1R8022 | Postman collection and documentation |
